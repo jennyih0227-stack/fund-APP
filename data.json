@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/02 12:52",
+  "updated_at": "2026/12/02 19:38",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -7,8 +7,8 @@
       "items": [
         {
           "name": "台灣加權指數",
-          "value": 41540.04,
-          "pct": 1.02,
+          "value": 41252.01,
+          "pct": -0.69,
           "url": "https://tw.stock.yahoo.com/quote/%5ETWII",
           "date": null,
           "unit": "點",
@@ -16,8 +16,8 @@
         },
         {
           "name": "元大台灣50 (0050)",
-          "value": 97.3499984741211,
-          "pct": 0.46439312812808126,
+          "value": 97.30000305175781,
+          "pct": -0.6128687076296827,
           "url": "https://tw.stock.yahoo.com/quote/0050",
           "date": null,
           "unit": "元",
@@ -25,8 +25,8 @@
         },
         {
           "name": "凱基台灣TOP50 (009816)",
-          "value": 14.300000190734863,
-          "pct": 0.6333578630984079,
+          "value": 14.270000457763672,
+          "pct": -0.9027719736833565,
           "url": "https://tw.stock.yahoo.com/quote/009816",
           "date": null,
           "unit": "元",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 24800.046875,
-          "pct": 1.3106465658519555,
+          "value": 24800.05078125,
+          "pct": 1.3106625232699047,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9883.185546875,
-          "pct": 4.709071343191824,
+          "value": 9883.1904296875,
+          "pct": 4.7091230749700035,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -115,19 +115,19 @@
       "items": [
         {
           "name": "瀚亞美國高科技基金",
-          "value": 119.26,
-          "pct": 5.1119337211352125,
+          "value": 123.9,
+          "pct": 3.8906590642294154,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP16-TFD8",
-          "date": "2026/11/30",
+          "date": "2026/12/01",
           "unit": "",
           "ok": true
         },
         {
           "name": "瀚亞外銷",
-          "value": 230.97,
-          "pct": 3.6530090203293923,
+          "value": 225.6,
+          "pct": -2.3249772697752977,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP04-TFD1",
-          "date": "2026/12/01",
+          "date": "2026/12/02",
           "unit": "",
           "ok": true
         }
@@ -139,8 +139,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 32.94599914550781,
-          "pct": 0.22237480697558076,
+          "value": 32.9739990234375,
+          "pct": 0.30755098415038445,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
