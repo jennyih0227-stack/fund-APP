@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/03 14:32",
+  "updated_at": "2026/12/03 17:19",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -124,10 +124,10 @@
         },
         {
           "name": "瀚亞外銷",
-          "value": 225.6,
-          "pct": -2.3249772697752977,
+          "value": 239.52,
+          "pct": 6.170212765957454,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP04-TFD1",
-          "date": "2026/12/02",
+          "date": "2026/12/03",
           "unit": "",
           "ok": true
         }
@@ -139,8 +139,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 32.95199966430664,
-          "pct": 0.15500649290418328,
+          "value": 32.96200180053711,
+          "pct": 0.18540719784806603,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
