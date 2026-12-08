@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/08 19:34",
+  "updated_at": "2026/12/09 01:50",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -16,8 +16,8 @@
         },
         {
           "name": "元大台灣50 (0050)",
-          "value": 91.30000305175781,
-          "pct": -0.381885944674279,
+          "value": 91.6500015258789,
+          "pct": -4.927385814122468,
           "url": "https://tw.stock.yahoo.com/quote/0050",
           "date": null,
           "unit": "元",
@@ -25,8 +25,8 @@
         },
         {
           "name": "凱基台灣TOP50 (009816)",
-          "value": 13.470000267028809,
-          "pct": -0.07417860198132213,
+          "value": 13.479999542236328,
+          "pct": -4.734982998985668,
           "url": "https://tw.stock.yahoo.com/quote/009816",
           "date": null,
           "unit": "元",
@@ -40,8 +40,8 @@
       "items": [
         {
           "name": "道瓊 (DJI)",
-          "value": 50420.609375,
-          "pct": -0.6701623315609782,
+          "value": 50554.6796875,
+          "pct": 0.265903792441025,
           "url": "https://tw.stock.yahoo.com/quote/%5EDJI",
           "date": null,
           "unit": "點",
@@ -49,8 +49,8 @@
         },
         {
           "name": "S&P500 (SPX)",
-          "value": 7222.5400390625,
-          "pct": -1.021365931142497,
+          "value": 7244.33984375,
+          "pct": 0.30183016735937207,
           "url": "https://tw.stock.yahoo.com/quote/%5EGSPC",
           "date": null,
           "unit": "點",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 23826.0390625,
-          "pct": -1.4914769343498688,
+          "value": 24015.1484375,
+          "pct": 0.7937088263136478,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 8991.849609375,
-          "pct": -3.958682323686423,
+          "value": 8952.173828125,
+          "pct": -0.44124160182387395,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -139,8 +139,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 32.926998138427734,
-          "pct": -0.34140824840942663,
+          "value": 32.95199966430664,
+          "pct": -0.26573730961756387,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
