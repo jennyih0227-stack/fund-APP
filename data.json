@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/11 08:31",
+  "updated_at": "2026/12/11 14:26",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -7,8 +7,8 @@
       "items": [
         {
           "name": "台灣加權指數",
-          "value": 38880.12,
-          "pct": 0.64,
+          "value": 36814.39,
+          "pct": -5.31,
           "url": "https://tw.stock.yahoo.com/quote/%5ETWII",
           "date": null,
           "unit": "點",
@@ -16,8 +16,8 @@
         },
         {
           "name": "元大台灣50 (0050)",
-          "value": 90.44999694824219,
-          "pct": -0.9310033681310592,
+          "value": 86.1500015258789,
+          "pct": -4.754002838522868,
           "url": "https://tw.stock.yahoo.com/quote/0050",
           "date": null,
           "unit": "元",
@@ -25,8 +25,8 @@
         },
         {
           "name": "凱基台灣TOP50 (009816)",
-          "value": 13.3100004196167,
-          "pct": -1.1878236394972388,
+          "value": 12.710000038146973,
+          "pct": -4.507891529330285,
           "url": "https://tw.stock.yahoo.com/quote/009816",
           "date": null,
           "unit": "元",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 8794.9453125,
-          "pct": -4.694275904362241,
+          "value": 8794.9501953125,
+          "pct": -4.694222992153649,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -139,8 +139,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 33.03499984741211,
-          "pct": 0.109092086113041,
+          "value": 33.05400085449219,
+          "pct": 0.16667263935337767,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
