@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/11 06:08",
+  "updated_at": "2026/12/11 08:31",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -139,8 +139,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 33.040000915527344,
-          "pct": 0.24058932115804152,
+          "value": 33.03499984741211,
+          "pct": 0.109092086113041,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
