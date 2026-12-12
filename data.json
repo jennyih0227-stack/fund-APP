@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/12 08:43",
+  "updated_at": "2026/12/12 14:24",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9167.837890625,
-          "pct": 4.23979314301564,
+          "value": 9167.83984375,
+          "pct": 4.239815350361408,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
