@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 00:50",
+  "updated_at": "2026/12/17 02:14",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -40,8 +40,8 @@
       "items": [
         {
           "name": "道瓊 (DJI)",
-          "value": 47867.078125,
-          "pct": 0.32185098249570454,
+          "value": 47870.76171875,
+          "pct": 0.32957121439083975,
           "url": "https://tw.stock.yahoo.com/quote/%5EDJI",
           "date": null,
           "unit": "點",
@@ -49,8 +49,8 @@
         },
         {
           "name": "S&P500 (SPX)",
-          "value": 6936.18994140625,
-          "pct": 0.6198626047135086,
+          "value": 6940.89990234375,
+          "pct": 0.6881876688204952,
           "url": "https://tw.stock.yahoo.com/quote/%5EGSPC",
           "date": null,
           "unit": "點",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 23252.63671875,
-          "pct": 0.6327547493375593,
+          "value": 23291.390625,
+          "pct": 0.8004738940696634,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9201.689453125,
-          "pct": 4.089267378488802,
+          "value": 9193.48828125,
+          "pct": 3.9964959394544293,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -139,8 +139,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 33.111000061035156,
-          "pct": 0.1706276871552608,
+          "value": 33.119998931884766,
+          "pct": 0.19785194917753068,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
