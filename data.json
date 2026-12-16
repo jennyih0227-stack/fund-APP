@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 14:23",
+  "updated_at": "2026/12/16 20:01",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -17,7 +17,7 @@
         {
           "name": "元大台灣50 (0050)",
           "value": 86.5,
-          "pct": -0.6318242762505063,
+          "pct": 1.7647058823529411,
           "url": "https://tw.stock.yahoo.com/quote/0050",
           "date": null,
           "unit": "元",
@@ -26,7 +26,7 @@
         {
           "name": "凱基台灣TOP50 (009816)",
           "value": 12.75,
-          "pct": -0.7009357594886879,
+          "pct": 1.9184633631266979,
           "url": "https://tw.stock.yahoo.com/quote/009816",
           "date": null,
           "unit": "元",
@@ -115,19 +115,19 @@
       "items": [
         {
           "name": "瀚亞美國高科技基金",
-          "value": 114.43,
-          "pct": -0.8834993503681212,
+          "value": 113.7,
+          "pct": -0.6379445949488805,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP16-TFD8",
-          "date": "2026/12/14",
+          "date": "2026/12/15",
           "unit": "",
           "ok": true
         },
         {
           "name": "瀚亞外銷",
-          "value": 192.42,
-          "pct": -3.7515006002400964,
+          "value": 200.98,
+          "pct": 4.448602016422411,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP04-TFD1",
-          "date": "2026/12/15",
+          "date": "2026/12/16",
           "unit": "",
           "ok": true
         }
