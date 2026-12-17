@@ -58,6 +58,11 @@
       "fund_id": "TFSO",
       "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFSO&B=01",
       "type": "fund"
+    },
+    "凱基台灣TEAM": {
+      "fund_id": "TF7J",
+      "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TF7J&B=01",
+      "type": "fund"
     }
   },
   "exchange_rate": {
