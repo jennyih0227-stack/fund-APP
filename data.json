@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 02:14",
+  "updated_at": "2026/12/18 06:23",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -40,8 +40,8 @@
       "items": [
         {
           "name": "道瓊 (DJI)",
-          "value": 48880.8515625,
-          "pct": 2.012733108527837,
+          "value": 48973.7890625,
+          "pct": 2.2066906211368686,
           "url": "https://tw.stock.yahoo.com/quote/%5EDJI",
           "date": null,
           "unit": "點",
@@ -49,8 +49,8 @@
         },
         {
           "name": "S&P500 (SPX)",
-          "value": 7178.52978515625,
-          "pct": 2.9315652349982315,
+          "value": 7196.60009765625,
+          "pct": 3.190671988829172,
           "url": "https://tw.stock.yahoo.com/quote/%5EGSPC",
           "date": null,
           "unit": "點",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 24346.904296875,
-          "pct": 3.8313934659999576,
+          "value": 24420.17578125,
+          "pct": 4.143871809497409,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 10066.9990234375,
-          "pct": 7.439429741585241,
+          "value": 10180.0341796875,
+          "pct": 8.645790515036882,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -82,37 +82,37 @@
       "items": [
         {
           "name": "凱基HITO",
-          "value": 9.87,
-          "pct": -1.003009027081258,
+          "value": 9.92,
+          "pct": 0.5065856129685989,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFQ8&B=01",
-          "date": "2026/12/15",
+          "date": "2026/12/16",
           "unit": "",
           "ok": true
         },
         {
           "name": "瀚亞新收益",
-          "value": 10.27,
-          "pct": -0.8687258687258673,
+          "value": 10.29,
+          "pct": 0.1947419668938615,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFWV&B=01",
-          "date": "2026/12/15",
+          "date": "2026/12/16",
           "unit": "",
           "ok": true
         },
         {
           "name": "瀚亞新收益N1",
-          "value": 9.13,
-          "pct": -0.8686210640608042,
+          "value": 9.15,
+          "pct": 0.21905805038334691,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFSO&B=01",
-          "date": "2026/12/15",
+          "date": "2026/12/16",
           "unit": "",
           "ok": true
         },
         {
           "name": "凱基台灣TEAM",
-          "value": 9.95,
-          "pct": -0.20060180541626227,
+          "value": 9.97,
+          "pct": 0.20100502512564172,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TF7J&B=01",
-          "date": "2026/12/15",
+          "date": "2026/12/16",
           "unit": "",
           "ok": true
         }
@@ -148,8 +148,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 33.11199951171875,
-          "pct": 0.0244641932595213,
+          "value": 33.10499954223633,
+          "pct": 0.003318741242930822,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
