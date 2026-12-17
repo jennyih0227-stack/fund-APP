@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 22:33",
+  "updated_at": "2026/12/18 02:14",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -16,8 +16,8 @@
         },
         {
           "name": "元大台灣50 (0050)",
-          "value": 89.94999694824219,
-          "pct": 3.9884357783146673,
+          "value": 86.5,
+          "pct": 1.7647058823529411,
           "url": "https://tw.stock.yahoo.com/quote/0050",
           "date": null,
           "unit": "元",
@@ -25,8 +25,8 @@
         },
         {
           "name": "凱基台灣TOP50 (009816)",
-          "value": 13.220000267028809,
-          "pct": 3.686276604147518,
+          "value": 12.75,
+          "pct": 1.9184633631266979,
           "url": "https://tw.stock.yahoo.com/quote/009816",
           "date": null,
           "unit": "元",
@@ -40,8 +40,8 @@
       "items": [
         {
           "name": "道瓊 (DJI)",
-          "value": 48290.48046875,
-          "pct": 0.7806480098322242,
+          "value": 48880.8515625,
+          "pct": 2.012733108527837,
           "url": "https://tw.stock.yahoo.com/quote/%5EDJI",
           "date": null,
           "unit": "點",
@@ -49,8 +49,8 @@
         },
         {
           "name": "S&P500 (SPX)",
-          "value": 7073.0498046875,
-          "pct": 1.4191079748701176,
+          "value": 7178.52978515625,
+          "pct": 2.9315652349982315,
           "url": "https://tw.stock.yahoo.com/quote/%5EGSPC",
           "date": null,
           "unit": "點",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 23901.4921875,
-          "pct": 1.9318599803825405,
+          "value": 24346.904296875,
+          "pct": 3.8313934659999576,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9771.26953125,
-          "pct": 4.2832748711594855,
+          "value": 10066.9990234375,
+          "pct": 7.439429741585241,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
