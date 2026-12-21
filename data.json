@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/21 14:46",
+  "updated_at": "2026/12/21 22:16",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -91,8 +91,8 @@
         },
         {
           "name": "瀚亞新收益",
-          "value": 10.48,
-          "pct": 1.846452866861043,
+          "value": 9.31,
+          "pct": 1.7486338797814223,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFWV&B=01",
           "date": "2026/12/17",
           "unit": "",
@@ -100,8 +100,8 @@
         },
         {
           "name": "瀚亞新收益N1",
-          "value": 9.31,
-          "pct": 1.7486338797814223,
+          "value": 10.48,
+          "pct": 1.846452866861043,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFSO&B=01",
           "date": "2026/12/17",
           "unit": "",
@@ -133,10 +133,10 @@
         },
         {
           "name": "瀚亞外銷",
-          "value": 209.27,
-          "pct": -1.69117301639498,
+          "value": 212.49,
+          "pct": 1.5386820853442915,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP04-TFD1",
-          "date": "2026/12/18",
+          "date": "2026/12/21",
           "unit": "",
           "ok": true
         }
@@ -148,8 +148,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 33.098899841308594,
-          "pct": 0.0964662571138385,
+          "value": 33.0369987487793,
+          "pct": -0.18701858015245004,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
