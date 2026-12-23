@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/23 08:13",
+  "updated_at": "2026/12/23 14:50",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -7,8 +7,8 @@
       "items": [
         {
           "name": "台灣加權指數",
-          "value": 38667.49,
-          "pct": -2.16,
+          "value": 37271.13,
+          "pct": -3.61,
           "url": "https://tw.stock.yahoo.com/quote/%5ETWII",
           "date": null,
           "unit": "點",
@@ -16,8 +16,8 @@
         },
         {
           "name": "元大台灣50 (0050)",
-          "value": 90.0,
-          "pct": 0.0555898315222674,
+          "value": 87.05000305175781,
+          "pct": -3.277774386935764,
           "url": "https://tw.stock.yahoo.com/quote/0050",
           "date": null,
           "unit": "元",
@@ -25,8 +25,8 @@
         },
         {
           "name": "凱基台灣TOP50 (009816)",
-          "value": 13.199999809265137,
-          "pct": -0.15128939001275052,
+          "value": 12.75,
+          "pct": -3.4090895133898402,
           "url": "https://tw.stock.yahoo.com/quote/009816",
           "date": null,
           "unit": "元",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 24745.98046875,
-          "pct": -1.0844457740809925,
+          "value": 25017.279296875,
+          "pct": 0.5187185683967069,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9662.634765625,
-          "pct": -4.572414787481669,
+          "value": 10125.6201171875,
+          "pct": -0.6747819443023501,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -124,10 +124,10 @@
       "items": [
         {
           "name": "瀚亞美國高科技基金",
-          "value": 128.07,
-          "pct": -0.0858168200967496,
+          "value": 123.42,
+          "pct": -3.6308268915436805,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP16-TFD8",
-          "date": "2026/12/21",
+          "date": "2026/12/22",
           "unit": "",
           "ok": true
         },
@@ -148,8 +148,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 33.07899856567383,
-          "pct": 0.19171869518980533,
+          "value": 33.1150016784668,
+          "pct": 0.3007671520813489,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
