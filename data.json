@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/25 03:26",
+  "updated_at": "2026/12/25 07:41",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -82,37 +82,37 @@
       "items": [
         {
           "name": "凱基HITO",
-          "value": 10.19,
-          "pct": -0.6822612085770009,
+          "value": 10.04,
+          "pct": -1.472031403336608,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFQ8&B=01",
-          "date": "2026/12/22",
+          "date": "2026/12/23",
           "unit": "",
           "ok": true
         },
         {
           "name": "瀚亞新收益",
-          "value": 9.39,
-          "pct": -0.31847133757961105,
+          "value": 9.43,
+          "pct": 0.42598509052182265,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFWV&B=01",
-          "date": "2026/12/22",
+          "date": "2026/12/23",
           "unit": "",
           "ok": true
         },
         {
           "name": "瀚亞新收益N1",
-          "value": 10.57,
-          "pct": -0.2830188679245223,
+          "value": 10.61,
+          "pct": 0.3784295175023571,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TFSO&B=01",
-          "date": "2026/12/22",
+          "date": "2026/12/23",
           "unit": "",
           "ok": true
         },
         {
           "name": "凱基台灣TEAM",
-          "value": 10.01,
-          "pct": -0.3980099502487654,
+          "value": 9.93,
+          "pct": -0.7992007992007999,
           "url": "https://kgilife.moneydj.com/w/CustFundIDMap.djhtm?A=TF7J&B=01",
-          "date": "2026/12/22",
+          "date": "2026/12/23",
           "unit": "",
           "ok": true
         }
@@ -148,8 +148,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 32.987998962402344,
-          "pct": -0.27178560501560745,
+          "value": 32.98500061035156,
+          "pct": -0.2808501225843378,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
