@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/25 07:41",
+  "updated_at": "2026/12/25 15:19",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9743.2529296875,
-          "pct": -0.8952719817387522,
+          "value": 9743.25,
+          "pct": -0.8953017814252595,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -148,8 +148,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 32.98500061035156,
-          "pct": -0.2808501225843378,
+          "value": 32.983001708984375,
+          "pct": -0.2138876601026979,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
