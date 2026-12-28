@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/28 15:40",
+  "updated_at": "2026/12/28 23:50",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -40,8 +40,8 @@
       "items": [
         {
           "name": "道瓊 (DJI)",
-          "value": 50539.1484375,
-          "pct": 0.8635363422288199,
+          "value": 50448.01171875,
+          "pct": -0.18032895600270274,
           "url": "https://tw.stock.yahoo.com/quote/%5EDJI",
           "date": null,
           "unit": "點",
@@ -49,8 +49,8 @@
         },
         {
           "name": "S&P500 (SPX)",
-          "value": 7430.93017578125,
-          "pct": 0.7114001711992785,
+          "value": 7397.009765625,
+          "pct": -0.4564759640294128,
           "url": "https://tw.stock.yahoo.com/quote/%5EGSPC",
           "date": null,
           "unit": "點",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 25187.150390625,
-          "pct": 0.6320256502857471,
+          "value": 24979.3828125,
+          "pct": -0.8248951346331498,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9743.25,
-          "pct": -0.8953017814252595,
+          "value": 9657.57421875,
+          "pct": -0.8793347317373567,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
@@ -133,10 +133,10 @@
         },
         {
           "name": "瀚亞外銷",
-          "value": 194.74,
-          "pct": 2.9063622912703444,
+          "value": 194.81,
+          "pct": 0.03594536304816328,
           "url": "https://kgilife.moneydj.com/w/wr/wr01.djhtm?a=ACCP04-TFD1",
-          "date": "2026/12/24",
+          "date": "2026/12/28",
           "unit": "",
           "ok": true
         }
@@ -148,8 +148,8 @@
       "items": [
         {
           "name": "美元/台幣 (USD)",
-          "value": 33.034000396728516,
-          "pct": -0.059597252294303786,
+          "value": 33.04899978637695,
+          "pct": -0.014218399462932274,
           "url": "https://tw.stock.yahoo.com/quote/USDTWD=X",
           "date": null,
           "unit": "",
