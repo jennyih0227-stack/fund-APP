@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027/01/01 09:32",
+  "updated_at": "2027/01/01 15:50",
   "sections": [
     {
       "title": "台股 ETF / 指數",
@@ -58,8 +58,8 @@
         },
         {
           "name": "那斯達克 (IXIC)",
-          "value": 24493.16796875,
-          "pct": -0.9569513274238434,
+          "value": 24493.169921875,
+          "pct": -0.9569434295702589,
           "url": "https://tw.stock.yahoo.com/quote/%5EIXIC",
           "date": null,
           "unit": "點",
@@ -67,8 +67,8 @@
         },
         {
           "name": "費城半導體 (SOX)",
-          "value": 9339.9208984375,
-          "pct": -1.5954391858869845,
+          "value": 9339.919921875,
+          "pct": -1.5954494748610524,
           "url": "https://tw.stock.yahoo.com/quote/%5ESOX",
           "date": null,
           "unit": "點",
